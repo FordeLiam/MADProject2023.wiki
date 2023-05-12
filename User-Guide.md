@@ -1,2 +1,2 @@
-Met Éireann Weather Database App - User Guide
+Met Éireann Weather Database App - User Guide:
 While on the homepage of the app, the user will be met with the current weather conditions of their current location[API]. Below the weather conditions there are 4 buttons, the first of which is an info button which takes the user to a page that instructs the user on the functionality of the app. Next, a History button accesses a page filled with the history of Met Éireann. The third button, the Contact Us button, brings the user to a page where you will find all the necessary contact information for Met Éireann. Finally, the fourth button sends the user to Met Éireann's website[Ionic Native plugin]. Thank you for using the Met Éireann Weather Database App!
